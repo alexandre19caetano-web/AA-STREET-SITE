@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo | A&A STREET</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="A&A STREET"></a>
+    <nav class="nav">
+      <a data-i18n="navHome" href="index.html">Início</a>
+      <a data-i18n="navCatalog" href="catalogo.html">Catálogo</a>
+      <a data-i18n="navAbout" href="sobre.html">Sobre Nós</a>
+      <a data-i18n="navTerms" href="termos.html">Termos e Condições</a>
+      <a data-i18n="navContacts" href="contactos.html">Contactos</a>
+    </nav>
+    <div class="header-actions">
+      <select id="languageSelect" aria-label="Language"><option value="pt">PT</option><option value="en">EN</option><option value="fr">FR</option></select>
+      <a class="cart-link" href="carrinho.html"><span data-i18n="cart">Carrinho</span> <b id="cartCount">0</b></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero compact">
+      <p class="eyebrow">DROP 01</p>
+      <h1 data-i18n="catalogTitle">Galeria de produtos</h1>
+      <p data-i18n="catalogIntro">Fotos grandes, descrições curtas e filtros por camisolas, hoodies e calças.</p>
+    </section>
+
+    <section class="catalog-layout">
+      <aside class="filters">
+        <h2 data-i18n="filters">Filtros</h2>
+        <button class="filter active" data-filter="all" data-i18n="all">Tudo</button>
+        <button class="filter" data-filter="camisolas" data-i18n="shirts">Camisolas</button>
+        <button class="filter" data-filter="hoodies">Hoodies</button>
+        <button class="filter" data-filter="calcas" data-i18n="pants">Calças</button>
+      </aside>
+      <section class="product-grid" id="productGrid"></section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><img class="footer-logo" src="assets/logo.png" alt="A&A STREET"><p data-i18n="footerText">Recebe alertas dos próximos lançamentos de hoodies e calças.</p></div>
+    <form class="newsletter" id="newsletterForm"><label data-i18n="newsletter">Newsletter</label><div><input type="email" required placeholder="email@exemplo.com"><button data-i18n="subscribe">Subscrever</button></div><small id="newsletterMessage"></small></form>
+    <nav><a data-i18n="navAbout" href="sobre.html">Sobre Nós</a><a data-i18n="navTerms" href="termos.html">Termos e Condições</a><a data-i18n="navContacts" href="contactos.html">Contactos</a></nav>
+  </footer>
+
+  <div class="agent-panel" id="agentPanel" aria-live="polite"><button id="agentClose" aria-label="Close">×</button><h3 id="agentTitle">Agent</h3><div id="agentMessages"></div><form id="agentForm"><input id="agentInput" placeholder="Escreve aqui..."><button>Enviar</button></form></div>
+  <button class="floating-agent" data-agent="order" data-i18n="help">Ajuda</button>
+  <script src="app.js"></script>
+</body>
+</html>

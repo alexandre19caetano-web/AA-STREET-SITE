@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A&A STREET</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="A&A STREET"></a>
+    <nav class="nav">
+      <a data-i18n="navHome" href="index.html">Início</a>
+      <a data-i18n="navCatalog" href="catalogo.html">Catálogo</a>
+      <a data-i18n="navAbout" href="sobre.html">Sobre Nós</a>
+      <a data-i18n="navTerms" href="termos.html">Termos e Condições</a>
+      <a data-i18n="navContacts" href="contactos.html">Contactos</a>
+    </nav>
+    <div class="header-actions">
+      <select id="languageSelect" aria-label="Language">
+        <option value="pt">PT</option>
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+      </select>
+      <a class="cart-link" href="carrinho.html"><span data-i18n="cart">Carrinho</span> <b id="cartCount">0</b></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A&A STREETLINE</p>
+        <h1>A&A STREET</h1>
+        <p data-i18n="heroText">Streetwear com identidade, atitude e presença. Primeiro drop focado em peças oversized com energia urbana.</p>
+        <a class="button primary" data-i18n="shopDrop" href="catalogo.html">Ver coleção</a>
+      </div>
+      <div class="hero-strip">
+        <img src="assets/product-23.png" alt="Pray Play Repeat black tee">
+        <img src="assets/product-08.png" alt="Built to Ball black tee">
+        <img src="assets/product-20.png" alt="Can't be broke black tee">
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <p class="eyebrow">DROP 01</p>
+        <h2 data-i18n="featuredTitle">Camisolas em destaque</h2>
+        <a class="text-link" data-i18n="seeAll" href="catalogo.html">Ver todas</a>
+      </div>
+      <div class="feature-grid">
+        <article>
+          <img src="assets/product-01.png" alt="Target black tee">
+          <h3>Built Different Target Tee</h3>
+          <p data-i18n="shortTarget">Visual técnico, preto pesado e detalhe vermelho.</p>
+        </article>
+        <article>
+          <img src="assets/product-06.png" alt="NBA black tee">
+          <h3>Game Time Tee</h3>
+          <p data-i18n="shortGame">Gráfico brutal com energia de court vintage.</p>
+        </article>
+        <article>
+          <img src="assets/product-18.png" alt="Street hustle black tee">
+          <h3>Street Hustle Tee</h3>
+          <p data-i18n="shortHustle">Grafismo graffiti para presença diária.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div>
+        <p class="eyebrow">SMART HELP</p>
+        <h2 data-i18n="agentsTitle">Agentes para comprar melhor</h2>
+        <p data-i18n="agentsText">Apoio instantâneo para estado da encomenda, sugestões de estilo urbano e escolha do tamanho certo.</p>
+      </div>
+      <div class="agent-cards">
+        <button class="agent-card" data-agent="order" data-i18n="orderAgent">Estado da encomenda</button>
+        <button class="agent-card" data-agent="stylist" data-i18n="stylistAgent">Personal stylist</button>
+        <button class="agent-card" data-agent="size" data-i18n="sizeAgent">Guia de tamanho</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <img class="footer-logo" src="assets/logo.png" alt="A&A STREET">
+      <p data-i18n="footerText">Recebe alertas dos próximos lançamentos de hoodies e calças.</p>
+    </div>
+    <form class="newsletter" id="newsletterForm">
+      <label data-i18n="newsletter">Newsletter</label>
+      <div><input type="email" required placeholder="email@exemplo.com"><button data-i18n="subscribe">Subscrever</button></div>
+      <small id="newsletterMessage"></small>
+    </form>
+    <nav>
+      <a data-i18n="navAbout" href="sobre.html">Sobre Nós</a>
+      <a data-i18n="navTerms" href="termos.html">Termos e Condições</a>
+      <a data-i18n="navContacts" href="contactos.html">Contactos</a>
+    </nav>
+  </footer>
+
+  <div class="agent-panel" id="agentPanel" aria-live="polite">
+    <button id="agentClose" aria-label="Close">×</button>
+    <h3 id="agentTitle">Agent</h3>
+    <div id="agentMessages"></div>
+    <form id="agentForm"><input id="agentInput" placeholder="Escreve aqui..."><button>Enviar</button></form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
